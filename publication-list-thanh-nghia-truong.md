@@ -1,13 +1,13 @@
 # Publication List - Thanh-Nghia Truong
 
-Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.docx` and the current website publication pages. Last reviewed: 2026-07-09. ICDAR and DAS 2026 entries verified against Springer on 2026-09-29.
+Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.docx` and the current website publication pages. Last reviewed: 2026-07-09. 2026 entries checked against publisher records and the IEICE programme on 2026-12-03.
 
 ## Summary
 
 - Peer-reviewed journal articles: 4
 - Refereed international conference/workshop papers from Nakagawa Lab/WACOM-TUAT list: 16
 - Additional earlier conference/thesis-related work on current website: 1
-- Technical reports and domestic presentations: 8
+- Technical reports and domestic presentations: 9 (including 1 scheduled presentation)
 - Theses: 3
 - Other outputs that can be listed separately: 1 tutorial, 2 patent applications
 
@@ -15,14 +15,14 @@ Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.do
 
 1. **Thanh-Nghia Truong**, Cuong Tuan Nguyen, and Masaki Nakagawa. "Syntactic Data Generation for Handwritten Mathematical Expression Recognition." *Pattern Recognition Letters*, Vol. 153, pp. 83-91, 2022.
 2. **Thanh-Nghia Truong**, Cuong Tuan Nguyen, Richard Zanibbi, Harold Mouchere, and Masaki Nakagawa. "A Survey on Handwritten Mathematical Expression Recognition: The Rise of Encoder-Decoder and GNN Models." *Pattern Recognition*, Vol. 153, 2024. DOI: 10.1016/j.patcog.2024.110531.
-3. Tomo Asakura, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Yoichi Tsuchida, Takahiro Yamamoto, Hiroshi Miyazawa, Nam Tuan Ly, Masato Nemoto, Masamitsu Ito, Toshihiko Horie, Keiichi Kaneko, and Masaki Nakagawa. "Automatic Scoring System for Digitized Handwritten Answers." *IEEE Access*, Vol. 14, pp. 25949-25967, 2026. DOI: 10.1109/ACCESS.2026.3663589.
-4. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Fumiko Yasuno, Vu Ngoc Thanh Sang, Pham The Bao, Cuong Tuan Nguyen, and Masaki Nakagawa. "A Moodle Plugin for Handwritten Answer Input, Management, and Recognition Supporting Japanese, English, Mathematical, and Chemical Formulas." *IEICE Transactions on Information and Systems*, Vol. E109-D, No. 12, pp. XX-YY, 2026. DOI: 10.1587/transinf.2025EDP7256.
+3. Tomo Asakura, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Yoichi Tsuchida, Takahiro Yamamoto, Hiroshi Miyazawa, Nam Tuan Ly, Masato Nemoto, Masamitsu Ito, Toshihiko Horie, Keiichi Kaneko, and Masaki Nakagawa. "Automatic Scoring System for Digitized Handwritten Answers." *IEEE Access*, Vol. 14, pp. 25949-25967, 2026. DOI: [10.1109/ACCESS.2026.3663589](https://doi.org/10.1109/ACCESS.2026.3663589).
+4. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Fumiko Yasuno, Vu Ngoc Thanh Sang, Pham The Bao, Cuong Tuan Nguyen, and Masaki Nakagawa. "A Moodle Plugin for Handwritten Answer Input, Management, and Recognition Supporting Japanese, English, Mathematical, and Chemical Formulas." *IEICE Transactions on Information and Systems*, Vol. E109-D, No. 12, pp. 1881–1890, 1 December 2026. DOI: [10.1587/transinf.2025EDP7256](https://doi.org/10.1587/transinf.2025EDP7256).
 
 ## Refereed International Conference and Workshop Papers
 
 1. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Cuong Tuan Nguyen, and Masaki Nakagawa. "Edge-Aware Relation Prediction for Symbol-Level Structure Refinement in Online Handwritten Mathematical Expressions." *Proc. DAS 2026*, LNCS 16851, pp. 409-424, 2026. DOI: [10.1007/978-3-032-36207-0_24](https://doi.org/10.1007/978-3-032-36207-0_24).
 2. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Nam Tuan Ly, Yoichi Tsuchida, Hiroshi Miyazawa, Tomo Asakura, Masamitsu Ito, Toshihiko Horie, Fumiko Yasuno, and Masaki Nakagawa. "Hierarchical Stroke-Level Clustering and Step-Level Segmentation for Automatic Scoring of Geometric Construction Answers with an Electronic Drawing Compass." *Proc. ICDAR 2026*, LNCS 16974, pp. 662-677, 2026. DOI: [10.1007/978-3-032-36039-7_39](https://doi.org/10.1007/978-3-032-36039-7_39).
-3. Nam Tuan Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Masamitsu Ito, and Masaki Nakagawa. "Contrastive Network-Based Similarity for Zero-Shot Automatic Scoring of Very Short Handwritten Answers." *Proc. Artificial Intelligence in Education (AIED) 2026*, Seoul, Korea, Part III, pp. 132-140, 2026.
+3. Nam Tuan Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Masamitsu Ito, and Masaki Nakagawa. "Contrastive Network-Based Similarity for Zero-Shot Automatic Scoring of Very Short Handwritten Answers." *Proc. Artificial Intelligence in Education (AIED) 2026*, Part III, LNCS 16583, pp. 132–140. First published online 28 June 2026. DOI: [10.1007/978-3-032-29760-0_15](https://doi.org/10.1007/978-3-032-29760-0_15).
 4. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Masaki Nakagawa, and Fumiko Yasuno. "Enhancing LMS-Based Assessment with Handwriting Input: The Design and Implementation of Handwritten Answer Input, Management, and Recognition." *CADGME 2025*, Luxembourg, 2025.
 5. Fumiko Yasuno, Tomo Asakura, Hiroshi Miyazawa, Masamitsu Ito, Toshihiko Horie, **Thanh-Nghia Truong**, and Masaki Nakagawa. "A Digital Compass Approach to Tracking Geometric Constructions for Formative Assessment." *CADGME 2025*, Luxembourg, 2025.
 6. Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Masaki Nakagawa, and Toshihiko Horie. "Automated Recognition and Scoring of Handwritten Short Answer: Insights from Japanese Elementary and Junior High Schools." *Proc. ICDAR 2025*, Wuhan, China, Part IV, pp. 281-293, 2025.
@@ -40,14 +40,15 @@ Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.do
 
 ## Technical Reports and Domestic Presentations
 
-1. Nam Tuan Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Masaki Nakagawa. "Contrastive Learning Network for Zero-Shot Automatic Scoring of Very Short Answers." *IEICE Technical Report*, PRMU2025-58, pp. 90-95, 2026.
-2. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Nam Tuan Ly, Yoichi Tsuchida, Hiroshi Miyazawa, Tomo Asakura, Masamitsu Ito, Toshihiko Horie, Fumiko Yasuno, and Masaki Nakagawa. "Automatic Scoring of Answers Using a Digital Compass for Geometric Construction Problems." *IEICE Technical Report*, PRMU2025-53, pp. 63-67, 2026.
-3. Tuan Nam Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Masaki Nakagawa. "Siamese Network-Based Image Similarity for Automatically Scoring Handwritten Text Answers." *IEICE Technical Report*, PRMU2024-63, pp. 100-105, 2025.
-4. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Masaki Nakagawa, and Fumiko Yasuno. "Integrating Handwriting User Interface and Recognition into Moodle for Answers in Japanese, English, Mathematical and Chemical Formulas." *IEICE Technical Report*, ET2024-78, pp. 98-105, 2025.
-5. Ryo Asakura, Hiroshi Miyazawa, Yoichi Tsuchida, Takahiro Yamamoto, Masato Nemoto, Masamitsu Ito, Toshihiko Horie, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Masaki Nakagawa, et al. "ASHITA: An Automatic and Semi-Automatic Scoring System for Handwritten Answers of Digital Ink." *IEICE Technical Report*, ET2024-87, pp. 151-158, 2025.
-6. Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Masaki Nakagawa, and Toshihiko Horie. "Automatic Scoring for Handwritten Answers from Elementary to Junior High School Grades in Japan." *IEICE Technical Report*, ET2024-77, pp. 90-97, 2025.
-7. Masaki Nakagawa, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Cuong Tuan Nguyen, Tomo Asakura, Hiroshi Miyazawa, and Toshihiko Horie. "Design Goals and Principles of an Automatic Scoring System for Handwritten Answers on Electronic Paper." *IEICE Technical Report*, ET2024-65, pp. 12-19, 2025.
-8. Hiroshi Miyazawa, Tomo Asakura, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Fumiko Yasuno, Toshihiko Horie, and Masaki Nakagawa. "Reference Answers Description for Automatic Scoring of Handwritten Geometrical Figure Answers." *Japanese Society for Educational Technology Spring Conference*, pp. 663-664, 2024.
+1. Hung Tuan Nguyen, Tomo Asakura, Hiroshi Miyazawa, **Thanh-Nghia Truong**, Yoichi Tsuchida, Cuong Tuan Nguyen, Masamitsu Ito, Toshihiko Horie, and Masaki Nakagawa. "Large Digital-Ink Dataset of Handwritten Drill Answers." *IEICE Technical Report, Vol. 126, No. 285, ET2026-58, pp. 42–47*. Presentation scheduled for 12 December 2026. [Programme entry](https://ken.ieice.org/ken/paper/20261212I2AP/eng/) and [issue contents](https://ken.ieice.org/ken/index/ieice-techrep-126-285-e.html).
+2. Nam Tuan Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Masaki Nakagawa. "Contrastive Learning Network for Zero-Shot Automatic Scoring of Very Short Answers." *IEICE Technical Report*, PRMU2025-58, pp. 90-95, 2026.
+3. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Nam Tuan Ly, Yoichi Tsuchida, Hiroshi Miyazawa, Tomo Asakura, Masamitsu Ito, Toshihiko Horie, Fumiko Yasuno, and Masaki Nakagawa. "Automatic Scoring of Answers Using a Digital Compass for Geometric Construction Problems." *IEICE Technical Report*, PRMU2025-53, pp. 63-67, 2026.
+4. Tuan Nam Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Masaki Nakagawa. "Siamese Network-Based Image Similarity for Automatically Scoring Handwritten Text Answers." *IEICE Technical Report*, PRMU2024-63, pp. 100-105, 2025.
+5. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Masaki Nakagawa, and Fumiko Yasuno. "Integrating Handwriting User Interface and Recognition into Moodle for Answers in Japanese, English, Mathematical and Chemical Formulas." *IEICE Technical Report*, ET2024-78, pp. 98-105, 2025.
+6. Ryo Asakura, Hiroshi Miyazawa, Yoichi Tsuchida, Takahiro Yamamoto, Masato Nemoto, Masamitsu Ito, Toshihiko Horie, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Masaki Nakagawa, et al. "ASHITA: An Automatic and Semi-Automatic Scoring System for Handwritten Answers of Digital Ink." *IEICE Technical Report*, ET2024-87, pp. 151-158, 2025.
+7. Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Masaki Nakagawa, and Toshihiko Horie. "Automatic Scoring for Handwritten Answers from Elementary to Junior High School Grades in Japan." *IEICE Technical Report*, ET2024-77, pp. 90-97, 2025.
+8. Masaki Nakagawa, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Cuong Tuan Nguyen, Tomo Asakura, Hiroshi Miyazawa, and Toshihiko Horie. "Design Goals and Principles of an Automatic Scoring System for Handwritten Answers on Electronic Paper." *IEICE Technical Report*, ET2024-65, pp. 12-19, 2025.
+9. Hiroshi Miyazawa, Tomo Asakura, Hung Tuan Nguyen, **Thanh-Nghia Truong**, Nam Tuan Ly, Fumiko Yasuno, Toshihiko Horie, and Masaki Nakagawa. "Reference Answers Description for Automatic Scoring of Handwritten Geometrical Figure Answers." *Japanese Society for Educational Technology Spring Conference*, pp. 663-664, 2024.
 
 ## Theses
 
@@ -63,6 +64,4 @@ Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.do
 
 ## Metadata to Confirm
 
-- The AIED 2026 entry differs between sources. The DOCX lists Masamitsu Ito as a co-author and uses "Very Short Handwritten Answers"; the earlier BibTeX pasted into chat listed three authors and the truncated title "Very Short". Confirm the final camera-ready metadata before publishing.
 - The professor DOCX duplicates "Content-Based Similarity for Automatic Scoring of Handwritten Descriptive Answers"; it is counted once here.
-- Some other 2026 entries still show `pp. XX-YY` or `to appear`; update these when final page numbers are available.

@@ -150,20 +150,41 @@
       authorComment: 'Published in the ICDAR 2026 proceedings; the publisher page is linked above.'
     },
     {
+      slug: 'contrastive-network-zero-shot-handwritten-scoring-2026',
+      category: 'scoring',
+      title: 'Contrastive Network-Based Similarity for Zero-Shot Automatic Scoring of Very Short Handwritten Answers',
+      venue: 'AIED, Part III, LNCS 16583, pp. 132–140',
+      year: '2026',
+      authors: 'Nam Tuan Ly, Hung Tuan Nguyen, Thanh-Nghia Truong, Masamitsu Ito, Masaki Nakagawa',
+      paperUrl: 'https://doi.org/10.1007/978-3-032-29760-0_15',
+      abstract: 'This study uses a contrastive learning model to compare handwritten answers of one or a few characters with an expected answer. The scoring method uses that similarity to mark an answer correct, incorrect, or uncertain. Experiments on elementary-school handwriting compare the approach with recognition-based scoring methods.',
+      contributions: [
+        'Learns image similarity for very short handwritten answers.',
+        'Uses similarity to score answers and flag uncertain cases for review.',
+        'Evaluates zero-shot performance and compares model backbones.'
+      ],
+      authorComment: 'First published online on June 28, 2026, in the AIED 2026 proceedings.'
+    },
+    {
       slug: 'automatic-scoring-digitized-handwritten-answers-2026',
       category: 'scoring',
       title: 'Automatic Scoring System for Digitized Handwritten Answers',
-      venue: 'IEEE Access',
+      venue: 'IEEE Access, Vol. 14, pp. 25949–25967',
       year: '2026',
       authors: 'Tomo Asakura, Hung Tuan Nguyen, Thanh-Nghia Truong, Yoichi Tsuchida, Takahiro Yamamoto, Hiroshi Miyazawa, Nam Tuan Ly, Masato Nemoto, Masamitsu Ito, Toshihiko Horie, Keiichi Kaneko, Masaki Nakagawa',
-      abstract: '',
-      contributions: []
+      paperUrl: 'https://doi.org/10.1109/ACCESS.2026.3663589',
+      abstract: 'This work presents an automatic and teacher-assisted scoring system for handwritten Japanese, English, and mathematics answers captured using electronic pens and paper. A feasibility study examined the workflow from question distribution and answer capture to score correction and return.',
+      contributions: [
+        'Connects digital handwriting capture, handwriting recognition, and automatic scoring.',
+        'Lets teachers review and correct scores before returning results.',
+        'Evaluates the feasibility of the complete workflow in educational settings.'
+      ]
     },
     {
       slug: 'moodle-plugin-handwritten-answer-recognition-2026',
       category: 'scoring',
       title: 'A Moodle Plugin for Handwritten Answer Input, Management, and Recognition Supporting Japanese, English, Mathematical, and Chemical Formulas',
-      venue: 'IEICE Transactions on Information and Systems',
+      venue: 'IEICE Transactions on Information and Systems, Vol. E109-D, No. 12, pp. 1881–1890',
       year: '2026',
       authors: 'Thanh-Nghia Truong, Hung Tuan Nguyen, Fumiko Yasuno, Vu Ngoc Thanh Sang, Pham The Bao, Cuong Tuan Nguyen, Masaki Nakagawa',
       paperUrl: 'https://doi.org/10.1587/transinf.2025EDP7256',
@@ -171,10 +192,9 @@
       contributions: [
         'Presents a Moodle plugin for handwritten answer input, management, and recognition.',
         'Supports Japanese, English, mathematical formulas, and chemical formulas in LMS-based assessment.',
-        'Provides an online publication record on J-STAGE / IEICE with DOI 10.1587/transinf.2025EDP7256.',
-        'Records the article/manuscript ID 2025EDP7256 and scheduled bibliographic placement in Vol. E109-D, No. 12, pp.-, Dec. 2026.'
+        'Retains both the original handwritten answer and the recognition output for review.'
       ],
-      authorComment: 'Advance online publication on J-STAGE / IEICE: June 16, 2026. Scheduled volume information from IEICE: Vol. E109-D, No. 12, pp.-, Dec. 2026. Article/Manuscript ID: 2025EDP7256.'
+      authorComment: 'Published in the December 2026 issue of IEICE Transactions on Information and Systems on December 1, 2026. First published online on June 16, 2026.'
     },
     {
       slug: 'recognition-scoring-handwritten-short-answer-2025',
