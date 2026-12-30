@@ -1,15 +1,15 @@
 # Publication List - Thanh-Nghia Truong
 
-Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.docx` and the current website publication pages. Last reviewed: 2026-07-09. 2026 entries checked against publisher records and the IEICE programme on 2026-12-03.
+Last updated: 2026-12-30. [ORCID](https://orcid.org/0000-0002-8635-8534) · [DBLP](https://dblp.org/pid/257/3392.html)
 
 ## Summary
 
 - Peer-reviewed journal articles: 4
 - Refereed international conference/workshop papers from Nakagawa Lab/WACOM-TUAT list: 16
 - Additional earlier conference/thesis-related work on current website: 1
-- Technical reports and domestic presentations: 9 (including 1 scheduled presentation)
+- Technical reports and domestic presentations: 9
 - Theses: 3
-- Other outputs that can be listed separately: 1 tutorial, 2 patent applications
+- Other outputs: 1 software archive, 1 tutorial, 2 published patent applications
 
 ## Peer-Reviewed Journal Articles
 
@@ -40,7 +40,7 @@ Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.do
 
 ## Technical Reports and Domestic Presentations
 
-1. Hung Tuan Nguyen, Tomo Asakura, Hiroshi Miyazawa, **Thanh-Nghia Truong**, Yoichi Tsuchida, Cuong Tuan Nguyen, Masamitsu Ito, Toshihiko Horie, and Masaki Nakagawa. "Large Digital-Ink Dataset of Handwritten Drill Answers." *IEICE Technical Report, Vol. 126, No. 285, ET2026-58, pp. 42–47*. Presentation scheduled for 12 December 2026. [Programme entry](https://ken.ieice.org/ken/paper/20261212I2AP/eng/) and [issue contents](https://ken.ieice.org/ken/index/ieice-techrep-126-285-e.html).
+1. Hung Tuan Nguyen, Tomo Asakura, Hiroshi Miyazawa, **Thanh-Nghia Truong**, Yoichi Tsuchida, Cuong Tuan Nguyen, Masamitsu Ito, Toshihiko Horie, and Masaki Nakagawa. "Large Digital-Ink Dataset of Handwritten Drill Answers." *IEICE Technical Report, Vol. 126, No. 285, ET2026-58, pp. 42–47*. Published 5 December 2026. [Report entry](https://ken.ieice.org/ken/paper/20261212I2AP/eng/) and [issue contents](https://ken.ieice.org/ken/index/ieice-techrep-126-285-e.html).
 2. Nam Tuan Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Masaki Nakagawa. "Contrastive Learning Network for Zero-Shot Automatic Scoring of Very Short Answers." *IEICE Technical Report*, PRMU2025-58, pp. 90-95, 2026.
 3. **Thanh-Nghia Truong**, Hung Tuan Nguyen, Nam Tuan Ly, Yoichi Tsuchida, Hiroshi Miyazawa, Tomo Asakura, Masamitsu Ito, Toshihiko Horie, Fumiko Yasuno, and Masaki Nakagawa. "Automatic Scoring of Answers Using a Digital Compass for Geometric Construction Problems." *IEICE Technical Report*, PRMU2025-53, pp. 63-67, 2026.
 4. Tuan Nam Ly, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Masaki Nakagawa. "Siamese Network-Based Image Similarity for Automatically Scoring Handwritten Text Answers." *IEICE Technical Report*, PRMU2024-63, pp. 100-105, 2025.
@@ -56,12 +56,17 @@ Draft based on `2026_7_8_Publicaitons since around 2015 for your applications.do
 2. **Thanh-Nghia Truong**. "Medical Images Sequence Normalization and Augmentation: Improve Liver Tumor Segmentation from Small Dataset." M.Sc. thesis, 2018.
 3. **Thanh-Nghia Truong**. "Building an Online Video Streaming System for E-learning." B.Sc. thesis, 2016.
 
+## Research Software
+
+1. Hung Tuan Nguyen, **Thanh-Nghia Truong**, Fumiko Yasuno, and Masaki Nakagawa. "A Moodle plugin for Handwritten Answer Input, Management and Recognition (HAIMR)." v1.5.1, Zenodo, 18 March 2026. DOI: [10.5281/zenodo.19079613](https://doi.org/10.5281/zenodo.19079613).
+
 ## Other Outputs
 
 1. **Thanh-Nghia Truong**, Cuong Tuan Nguyen, Nam Tuan Ly, Harold Mouchere, and Masaki Nakagawa. "Tutorial on Handwritten Mathematical Recognition in the Last Decade." *International Conference on Pattern Recognition*, 2024.
-2. Hiroshi Miyazawa, Tomo Asakura, Toshihiko Horie, Takahiro Yamamoto, Yoichi Tsuchida, Masamitsu Ito, Fumiko Yasuno, Masaki Nakagawa, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Nam Tuan Ly. "Automatic Scoring Device, Program, and System." Patent application JP2024-030402, 2024.
-3. Masaki Nakagawa, Hung Tuan Nguyen, Nam Tuan Ly, **Thanh-Nghia Truong**, Ryo Asakura, Hiroshi Miyazawa, and Toshihiko Horie. "Scoring System and Scoring Method." Patent application JP2024-139228, 2024.
+2. Hiroshi Miyazawa, Tomo Asakura, Toshihiko Horie, Takahiro Yamamoto, Yoichi Tsuchida, Masamitsu Ito, Fumiko Yasuno, Masaki Nakagawa, Hung Tuan Nguyen, **Thanh-Nghia Truong**, and Nam Tuan Ly. "Automatic Scoring Device, Program, and System." Japanese patent application 特願2024-030402, published as [JP2025132677A](https://patents.google.com/patent/JP2025132677A/en) on 10 September 2025.
+3. Masaki Nakagawa, Hung Tuan Nguyen, Nam Tuan Ly, **Thanh-Nghia Truong**, Ryo Asakura, Hiroshi Miyazawa, and Toshihiko Horie. "Scoring System and Scoring Method." Japanese patent application 特願2024-139228, published as [JP2026036553A](https://patents.google.com/patent/JP2026036553A/en) on 5 March 2026.
 
 ## Metadata to Confirm
 
+- The original list was compiled from `2026_7_8_Publicaitons since around 2015 for your applications.docx` and the website. The 2026 paper entries were checked against publisher records on 2026-12-03.
 - The professor DOCX duplicates "Content-Based Similarity for Automatic Scoring of Handwritten Descriptive Answers"; it is counted once here.

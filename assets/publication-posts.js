@@ -188,13 +188,14 @@
       year: '2026',
       authors: 'Thanh-Nghia Truong, Hung Tuan Nguyen, Fumiko Yasuno, Vu Ngoc Thanh Sang, Pham The Bao, Cuong Tuan Nguyen, Masaki Nakagawa',
       paperUrl: 'https://doi.org/10.1587/transinf.2025EDP7256',
+      codeUrl: 'https://doi.org/10.5281/zenodo.19079613',
       abstract: 'This paper presents a Moodle plugin for handwritten answer input, management, and recognition. The system supports Japanese, English, mathematical formulas, and chemical formulas, allowing learners to submit handwritten responses while preserving answer data for management, recognition, review, and assessment workflows.',
       contributions: [
         'Presents a Moodle plugin for handwritten answer input, management, and recognition.',
         'Supports Japanese, English, mathematical formulas, and chemical formulas in LMS-based assessment.',
         'Retains both the original handwritten answer and the recognition output for review.'
       ],
-      authorComment: 'Published in the December 2026 issue of IEICE Transactions on Information and Systems on December 1, 2026. First published online on June 16, 2026.'
+      authorComment: 'First published online on June 16, 2026 and included in the December 2026 issue of IEICE Transactions on Information and Systems. The code link opens the HAIMR v1.5.1 archive on Zenodo.'
     },
     {
       slug: 'recognition-scoring-handwritten-short-answer-2025',
